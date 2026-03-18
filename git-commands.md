@@ -22,4 +22,5 @@ git checkout -b branchname = -b for the crating new branch and u will enter that
 git checkout branchname = switch into different branch with the commit history will be there.
 git reset = undo changes by moving the current branch pointer head to diiferent commit.
 git revert = undo changes by creating a new commit thet reverse the effect of a previous commit.
+git tag= give the tag for identify
 
