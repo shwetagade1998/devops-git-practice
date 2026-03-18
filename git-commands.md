@@ -23,4 +23,5 @@ git checkout branchname = switch into different branch with the commit history w
 git reset = undo changes by moving the current branch pointer head to diiferent commit.
 git revert = undo changes by creating a new commit thet reverse the effect of a previous commit.
 git tag= give the tag for identify
+git commit -m "msg for commit"
 
